@@ -6,11 +6,11 @@ Steel Ball Run is great, but the ending song of the first season isn't so great.
 This is essentially my first script (might be a bit excessive to even call it a script) and my first attempt at using detailed ffmpeg arguments, which took a long time to look up. Basically, expect this to be not so high quality, but hopefully functional for if someone wants it. Feedback would be appreciated as long as it is constructive.
 
 **Requirements**
-A computer (that runs windows)
-Windows 10 maybe? Should work on 11 but I haven't tested
-FFMPEG (naturally)
-A legally obtained copy of a Steel Ball Run Episode (or hell, any other show that you need to replace the video and audio of a 90 second section and have a legally obtained copy of, could be useful for other things)
-A replacement video file that gets renamed to "splice.webm" (I ripped my replacement from youtube [https://youtube.com/watch?v=5W1m6BqvQu4]), that is 90 seconds long. If it is longer, I have no idea what the script will do (probably explode)
+- A computer (that runs windows)
+- Windows 10 maybe? Should work on 11 but I haven't tested
+- FFMPEG (naturally)
+- A legally obtained copy of a Steel Ball Run Episode (or hell, any other show that you need to replace the video and audio of a 90 second section and have a legally obtained copy of, could be useful for other things)
+- A replacement video file that gets renamed to "splice.webm" (I ripped my replacement from youtube with yt-dlp [https://youtube.com/watch?v=5W1m6BqvQu4]), that is 90 seconds long. If it is longer, I have no idea what the script will do (probably explode)
 
 Here are the basic mechanics if you are interested:
 
